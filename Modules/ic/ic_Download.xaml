@@ -1,0 +1,501 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="ic_Download" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:mva="clr-namespace:Microsoft.VisualBasic.Activities;assembly=System.Activities" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=mscorlib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=mscorlib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property sap2010:Annotation.AnnotationText="Transaction item to be processed." Name="in_TransactionItem" Type="InArgument(x:String)" />
+  </x:Members>
+  <mva:VisualBasic.Settings>
+    <x:Null />
+  </mva:VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>1210,2524</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>ic_DownloadABS_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Activities.DynamicUpdate</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>Microsoft.VisualBasic.CompilerServices</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.AzureWVD</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="ic_Download" sap:VirtualizedContainerService.HintSize="839,2459" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Navigate to botton menu" sap:VirtualizedContainerService.HintSize="797,66" sap2010:WorkflowViewState.IdRef="Sequence_5">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Delay DisplayName="Delay 6s" Duration="00:00:06" sap:VirtualizedContainerService.HintSize="334,22" sap2010:WorkflowViewState.IdRef="Delay_1" />
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'client'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_31" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition Position="Center">
+            <ui:CursorPosition.OffsetX>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetX>
+            <ui:CursorPosition.OffsetY>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetY>
+          </ui:CursorPosition>
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="5bacb560-934d-49bf-85b1-cc6a36e1c3ce" InformativeScreenshot="334db53db22f4f293eb1e35ad0b26667" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;ctrl idx='4' role='client' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'WindowsForms10.Window.8...'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_9" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="3" OffsetY="-3" Position="BottomLeft" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e99e0c5-cfdb-4944-b182-9a31c0d8ef7a" InformativeScreenshot="eafa564b2cf98ebcb8c0dd90cf927f4c" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' idx='1' /&gt;&lt;ctrl automationid='DownPageButton' /&gt;" WaitForReady="COMPLETE">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'client'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_30" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition Position="Center">
+            <ui:CursorPosition.OffsetX>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetX>
+            <ui:CursorPosition.OffsetY>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetY>
+          </ui:CursorPosition>
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="5bacb560-934d-49bf-85b1-cc6a36e1c3ce" InformativeScreenshot="334db53db22f4f293eb1e35ad0b26667" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;ctrl idx='4' role='client' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'WindowsForms10.Window.8...'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_25" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="3" OffsetY="-3" Position="BottomLeft" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e99e0c5-cfdb-4944-b182-9a31c0d8ef7a" InformativeScreenshot="eafa564b2cf98ebcb8c0dd90cf927f4c" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' idx='1' /&gt;&lt;ctrl automationid='DownPageButton' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'WindowsForms10.Window.8...'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_28" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="3" OffsetY="-3" Position="BottomLeft" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e99e0c5-cfdb-4944-b182-9a31c0d8ef7a" InformativeScreenshot="eafa564b2cf98ebcb8c0dd90cf927f4c" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' idx='1' /&gt;&lt;ctrl automationid='DownPageButton' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'WindowsForms10.Window.8...'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_29" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="3" OffsetY="-3" Position="BottomLeft" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e99e0c5-cfdb-4944-b182-9a31c0d8ef7a" InformativeScreenshot="eafa564b2cf98ebcb8c0dd90cf927f4c" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' idx='1' /&gt;&lt;ctrl automationid='DownPageButton' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'WindowsForms10.Window.8...'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_26" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="3" OffsetY="-3" Position="BottomLeft" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="6e99e0c5-cfdb-4944-b182-9a31c0d8ef7a" InformativeScreenshot="eafa564b2cf98ebcb8c0dd90cf927f4c" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;ctrl automationid='NonClientVerticalScrollBar' idx='1' /&gt;&lt;ctrl automationid='DownPageButton' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+    </Sequence>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="797,91" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Downloading &quot; + in_TransactionItem +&quot;...&quot;]" />
+    <If Condition="[in_TransactionItem = &quot;ABS&quot;]" DisplayName="If ABS" sap:VirtualizedContainerService.HintSize="797,550" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Then>
+        <Sequence DisplayName="Select ABS" sap:VirtualizedContainerService.HintSize="376,392" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click Image 'icbusinessmanager.exe IC'" sap:VirtualizedContainerService.HintSize="334,154" sap2010:WorkflowViewState.IdRef="ClickImage_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+            <ui:ClickImage.CursorPosition>
+              <ui:CursorPosition Position="TopLeft">
+                <ui:CursorPosition.OffsetX>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetX>
+                <ui:CursorPosition.OffsetY>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetY>
+              </ui:CursorPosition>
+            </ui:ClickImage.CursorPosition>
+            <ui:ClickImage.Image>
+              <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" Profile="Basic" TargetImageBase64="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" />
+            </ui:ClickImage.Image>
+            <ui:ClickImage.Target>
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="da48f28b-4912-4435-8a65-58ed169b913b" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;">
+                <ui:Target.TimeoutMS>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:Target.TimeoutMS>
+                <ui:Target.WaitForReady>
+                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                </ui:Target.WaitForReady>
+              </ui:Target>
+            </ui:ClickImage.Target>
+          </ui:ClickImage>
+          <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_DOUBLE" DisplayName="Click 'outline item  ABS'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+            <ui:Click.CursorPosition>
+              <ui:CursorPosition Position="Center">
+                <ui:CursorPosition.OffsetX>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetX>
+                <ui:CursorPosition.OffsetY>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetY>
+              </ui:CursorPosition>
+            </ui:Click.CursorPosition>
+            <ui:Click.Target>
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="30674f59-ee7a-4d3e-b2f5-32abecdb5ff2" InformativeScreenshot="3e8959d74255f82bd9a48d0637ca4657" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.SysTreeView*' idx='16' /&gt;&lt;ctrl name='ABS' role='outline item' /&gt;">
+                <ui:Target.TimeoutMS>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:Target.TimeoutMS>
+                <ui:Target.WaitForReady>
+                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                </ui:Target.WaitForReady>
+              </ui:Target>
+            </ui:Click.Target>
+          </ui:Click>
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Select Pausas Total" sap:VirtualizedContainerService.HintSize="376,392" sap2010:WorkflowViewState.IdRef="Sequence_9">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click Image 'icbusinessmanager.exe IC'" sap:VirtualizedContainerService.HintSize="334,154" sap2010:WorkflowViewState.IdRef="ClickImage_3" KeyModifiers="None" MouseButton="BTN_LEFT">
+            <ui:ClickImage.CursorPosition>
+              <ui:CursorPosition Position="TopLeft">
+                <ui:CursorPosition.OffsetX>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetX>
+                <ui:CursorPosition.OffsetY>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetY>
+              </ui:CursorPosition>
+            </ui:ClickImage.CursorPosition>
+            <ui:ClickImage.Image>
+              <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" Profile="Basic" TargetImageBase64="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" />
+            </ui:ClickImage.Image>
+            <ui:ClickImage.Target>
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="da48f28b-4912-4435-8a65-58ed169b913b" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;">
+                <ui:Target.TimeoutMS>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:Target.TimeoutMS>
+                <ui:Target.WaitForReady>
+                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                </ui:Target.WaitForReady>
+              </ui:Target>
+            </ui:ClickImage.Target>
+          </ui:ClickImage>
+          <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_DOUBLE" DisplayName="Click 'outline item'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_22" KeyModifiers="None" MouseButton="BTN_LEFT">
+            <ui:Click.CursorPosition>
+              <ui:CursorPosition Position="Center">
+                <ui:CursorPosition.OffsetX>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetX>
+                <ui:CursorPosition.OffsetY>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:CursorPosition.OffsetY>
+              </ui:CursorPosition>
+            </ui:Click.CursorPosition>
+            <ui:Click.Target>
+              <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="eb4fa248-2b30-430c-9898-467396fb66fb" InformativeScreenshot="5e11d5c89d3ebf8a3153ba5a5aa6e3c8" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='WinFormsNavBarView' /&gt;&lt;wnd cls='WindowsForms10.Window.*' idx='3' /&gt;&lt;wnd cls='WindowsForms10.SysTreeView*' idx='16' /&gt;&lt;ctrl name='Pausas Total' role='outline item' /&gt;">
+                <ui:Target.TimeoutMS>
+                  <InArgument x:TypeArguments="x:Int32" />
+                </ui:Target.TimeoutMS>
+                <ui:Target.WaitForReady>
+                  <InArgument x:TypeArguments="ui:WaitForReady" />
+                </ui:Target.WaitForReady>
+              </ui:Target>
+            </ui:Click.Target>
+          </ui:Click>
+        </Sequence>
+      </If.Else>
+    </If>
+    <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'push button  _OK'" sap:VirtualizedContainerService.HintSize="797,106" sap2010:WorkflowViewState.IdRef="Click_23" KeyModifiers="None" MouseButton="BTN_LEFT">
+      <ui:Click.CursorPosition>
+        <ui:CursorPosition Position="Center">
+          <ui:CursorPosition.OffsetX>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetX>
+          <ui:CursorPosition.OffsetY>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetY>
+        </ui:CursorPosition>
+      </ui:Click.CursorPosition>
+      <ui:Click.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0c90c403-8d2d-459d-b77e-a054fb4908c6" InformativeScreenshot="8319afe7e271c9ba1aaf6995affa011f" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='Interaction Reporter' /&gt;&lt;ctrl automationid='_OK' /&gt;" TimeoutMS="10000">
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:Click.Target>
+    </ui:Click>
+    <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" ContinueOnError="True" DisplayName="Click 'push button  _OK'" sap:VirtualizedContainerService.HintSize="797,106" sap2010:WorkflowViewState.IdRef="Click_24" KeyModifiers="None" MouseButton="BTN_LEFT">
+      <ui:Click.CursorPosition>
+        <ui:CursorPosition Position="Center">
+          <ui:CursorPosition.OffsetX>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetX>
+          <ui:CursorPosition.OffsetY>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetY>
+        </ui:CursorPosition>
+      </ui:Click.CursorPosition>
+      <ui:Click.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="0c90c403-8d2d-459d-b77e-a054fb4908c6" InformativeScreenshot="8319afe7e271c9ba1aaf6995affa011f" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='Interaction Reporter' /&gt;&lt;ctrl automationid='_OK' /&gt;" TimeoutMS="2000">
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:Click.Target>
+    </ui:Click>
+    <ui:WaitUiElementAppear FoundElement="{x:Null}" DisplayName="Waiting to display" sap:VirtualizedContainerService.HintSize="797,106" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1" WaitActive="True" WaitVisible="True">
+      <ui:WaitUiElementAppear.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a9f8b444-961f-4f49-87ca-e2d6a4a736b1" InformativeScreenshot="df4fc827aeb9759aa3d3c610908e7dba" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='Viewer' /&gt;&lt;wnd cls='WindowsForms10.Window.*' title='ReportViewer' /&gt;&lt;wnd ctrlname='firstReportView' /&gt;&lt;wnd aaname='ActiveReport&amp;apos;s Viewer Content' cls='WindowsForms10.Window.*' /&gt;">
+          <ui:Target.TimeoutMS>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:Target.TimeoutMS>
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:WaitUiElementAppear.Target>
+    </ui:WaitUiElementAppear>
+    <Sequence DisplayName="Export to excel" sap:VirtualizedContainerService.HintSize="797,810" sap2010:WorkflowViewState.IdRef="Sequence_7">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'push button  Exportar'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_5" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition OffsetX="-3" OffsetY="3" Position="TopRight" />
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="9c94b40e-ee75-462b-a15d-85f780a93bfa" InformativeScreenshot="fc616ac3d33656985f04a6160afba655" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;ctrl automationid='Reporting.Engine.Export' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'menu item  Formatado'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_6" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition Position="Center">
+            <ui:CursorPosition.OffsetX>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetX>
+            <ui:CursorPosition.OffsetY>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetY>
+          </ui:CursorPosition>
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="8250331f-cdb5-4506-b8a1-844c0f5d9177" InformativeScreenshot="98f8bf432515e756569f1d9942054e64" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' idx='*' /&gt;&lt;ctrl automationid='Reporting.Engine.FormattedExportButtonMenu' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'menu item  Excel'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_7" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition Position="Center">
+            <ui:CursorPosition.OffsetX>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetX>
+            <ui:CursorPosition.OffsetY>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetY>
+          </ui:CursorPosition>
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="71a257ec-6fec-4f2e-9a67-f32a37bf37fd" InformativeScreenshot="1dd9eb9ac26f37149a9ca501271c58d5" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' idx='*' /&gt;&lt;ctrl automationid='Reporting.Engine.ExportExcel' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+      <ui:TypeInto AlterIfDisabled="{x:Null}" ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" DisplayName="Type Into 'explorer.exe IC'" sap:VirtualizedContainerService.HintSize="334,134" sap2010:WorkflowViewState.IdRef="TypeInto_1" Text="[in_TransactionItem+&quot;[k(enter)]&quot;]">
+        <ui:TypeInto.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a817c184-6484-4f2b-b341-7b822c0dbfed" InformativeScreenshot="2a9c79ed9cdd597bad7849fabd8f3b17" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='#32770' title='Exportar' /&gt;&lt;wnd aaname='Explorer Pane' cls='DirectUIHWND' /&gt;&lt;wnd aaname='File name:' cls='ComboBox' /&gt;&lt;wnd ctrlid='1001' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:TypeInto.Target>
+      </ui:TypeInto>
+      <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'Button'" sap:VirtualizedContainerService.HintSize="334,106" sap2010:WorkflowViewState.IdRef="Click_8" KeyModifiers="None" MouseButton="BTN_LEFT">
+        <ui:Click.CursorPosition>
+          <ui:CursorPosition Position="Center">
+            <ui:CursorPosition.OffsetX>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetX>
+            <ui:CursorPosition.OffsetY>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:CursorPosition.OffsetY>
+          </ui:CursorPosition>
+        </ui:Click.CursorPosition>
+        <ui:Click.Target>
+          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a6e00f53-8a18-4ece-8b5d-feedde1a7e79" InformativeScreenshot="4c00048d2276ada977beb4a254c91b1d" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='#32770' title='Exportar' /&gt;&lt;wnd ctrlid='6' title='&amp;amp;Yes' /&gt;">
+            <ui:Target.TimeoutMS>
+              <InArgument x:TypeArguments="x:Int32" />
+            </ui:Target.TimeoutMS>
+            <ui:Target.WaitForReady>
+              <InArgument x:TypeArguments="ui:WaitForReady" />
+            </ui:Target.WaitForReady>
+          </ui:Target>
+        </ui:Click.Target>
+      </ui:Click>
+    </Sequence>
+    <ui:WaitUiElementAppear FoundElement="{x:Null}" ContinueOnError="True" DisplayName="Waiting to display" sap:VirtualizedContainerService.HintSize="797,106" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_3" WaitActive="True" WaitVisible="True">
+      <ui:WaitUiElementAppear.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a9f8b444-961f-4f49-87ca-e2d6a4a736b1" InformativeScreenshot="df4fc827aeb9759aa3d3c610908e7dba" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;wnd ctrlname='Viewer' /&gt;&lt;wnd cls='WindowsForms10.Window.*' title='ReportViewer' /&gt;&lt;wnd ctrlname='firstReportView' /&gt;&lt;wnd aaname='ActiveReport&amp;apos;s Viewer Content' cls='WindowsForms10.Window.*' /&gt;" TimeoutMS="40000">
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:WaitUiElementAppear.Target>
+    </ui:WaitUiElementAppear>
+    <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Close Tap" sap:VirtualizedContainerService.HintSize="797,106" sap2010:WorkflowViewState.IdRef="Click_21" KeyModifiers="None" MouseButton="BTN_LEFT">
+      <ui:Click.CursorPosition>
+        <ui:CursorPosition Position="Center">
+          <ui:CursorPosition.OffsetX>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetX>
+          <ui:CursorPosition.OffsetY>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:CursorPosition.OffsetY>
+        </ui:CursorPosition>
+      </ui:Click.CursorPosition>
+      <ui:Click.Target>
+        <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="721c5182-f062-45a6-bfed-7eaafb01a62e" InformativeScreenshot="8ee06468324c4fbd91b9fb6875df1865" Selector="&lt;rdp app='mstsc.exe' cls='TscShellContainerClass' title='BRSPORPA - BRSPORPA.LUXGROUP.NET - Remote Desktop Connection' /&gt;&lt;wnd app='icbusinessmanager.exe' cls='HwndWrapper*' title='IC Business Manager - Interaction Reporter' /&gt;&lt;ctrl automationid='closeBtn' idx='2' role='push button' /&gt;">
+          <ui:Target.TimeoutMS>
+            <InArgument x:TypeArguments="x:Int32" />
+          </ui:Target.TimeoutMS>
+          <ui:Target.WaitForReady>
+            <InArgument x:TypeArguments="ui:WaitForReady" />
+          </ui:Target.WaitForReady>
+        </ui:Target>
+      </ui:Click.Target>
+    </ui:Click>
+  </Sequence>
+</Activity>
